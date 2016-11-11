@@ -1,0 +1,1 @@
+How to effectively use partitioning in Spark
