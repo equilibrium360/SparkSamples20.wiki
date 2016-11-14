@@ -1,0 +1,1 @@
+ ERROR YarnScheduler: Lost executor 63 on bdpd-vm02-6.uhc.com: Container killed by YARN for exceeding memory limits. 5.0 GB of 5 GB physical memory used. Consider boosting spark.yarn.executor.memoryOverhead.
